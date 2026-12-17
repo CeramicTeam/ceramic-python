@@ -4,10 +4,10 @@ requires-python = ">=3.10"
 resolution-markers = [
     "python_full_version >= '3.14' and extra != 'group-10-ceramic-ai-pydantic-v1' and extra == 'group-10-ceramic-ai-pydantic-v2'",
     "python_full_version >= '3.11' and python_full_version < '3.14' and extra != 'group-10-ceramic-ai-pydantic-v1' and extra == 'group-10-ceramic-ai-pydantic-v2'",
-    "python_full_version < '3.11' and extra != 'group-10-ceramic-ai-pydantic-v1' and extra == 'group-10-ceramic-ai-pydantic-v2'",
     "python_full_version >= '3.11' and extra == 'group-10-ceramic-ai-pydantic-v1' and extra != 'group-10-ceramic-ai-pydantic-v2'",
-    "python_full_version < '3.11' and extra == 'group-10-ceramic-ai-pydantic-v1' and extra != 'group-10-ceramic-ai-pydantic-v2'",
     "python_full_version >= '3.11' and extra != 'group-10-ceramic-ai-pydantic-v1' and extra != 'group-10-ceramic-ai-pydantic-v2'",
+    "python_full_version < '3.11' and extra != 'group-10-ceramic-ai-pydantic-v1' and extra == 'group-10-ceramic-ai-pydantic-v2'",
+    "python_full_version < '3.11' and extra == 'group-10-ceramic-ai-pydantic-v1' and extra != 'group-10-ceramic-ai-pydantic-v2'",
     "python_full_version < '3.11' and extra != 'group-10-ceramic-ai-pydantic-v1' and extra != 'group-10-ceramic-ai-pydantic-v2'",
 ]
 conflicts = [[
@@ -269,7 +269,7 @@ wheels = [
 
 [[package]]
 name = "ceramic-ai"
-version = "2.5.0"
+version = "3.0.0"
 source = { editable = "." }
 dependencies = [
     { name = "anyio" },
@@ -1214,8 +1214,8 @@ source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.14' and extra != 'group-10-ceramic-ai-pydantic-v1' and extra == 'group-10-ceramic-ai-pydantic-v2'",
     "python_full_version >= '3.11' and python_full_version < '3.14' and extra != 'group-10-ceramic-ai-pydantic-v1' and extra == 'group-10-ceramic-ai-pydantic-v2'",
-    "python_full_version < '3.11' and extra != 'group-10-ceramic-ai-pydantic-v1' and extra == 'group-10-ceramic-ai-pydantic-v2'",
     "python_full_version >= '3.11' and extra != 'group-10-ceramic-ai-pydantic-v1' and extra != 'group-10-ceramic-ai-pydantic-v2'",
+    "python_full_version < '3.11' and extra != 'group-10-ceramic-ai-pydantic-v1' and extra == 'group-10-ceramic-ai-pydantic-v2'",
     "python_full_version < '3.11' and extra != 'group-10-ceramic-ai-pydantic-v1' and extra != 'group-10-ceramic-ai-pydantic-v2'",
 ]
 dependencies = [

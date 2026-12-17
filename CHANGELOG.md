@@ -1,5 +1,17 @@
 # Changelog
 
+## 3.0.0 (2026-12-17)
+
+Full Changelog: [v2.5.0...v3.0.0](https://github.com/CeramicTeam/ceramic-python/compare/v2.5.0...v3.0.0)
+
+### ⚠ BREAKING CHANGES
+
+* Python 3.9 is no longer supported; the minimum is now Python 3.10. Python 3.9 reached end of life in October 2025, and the patched releases of aiohttp, anyio, multidict and pytest require 3.10. Users on 3.9 will keep resolving to 2.5.0.
+
+### Chores
+
+* **deps:** upgrade locked dependencies to resolve Dependabot security alerts
+
 ## 2.5.0 (2026-08-19)
 
 Full Changelog: [v2.4.3...v2.5.0](https://github.com/CeramicTeam/ceramic-python/compare/v2.4.3...v2.5.0)
